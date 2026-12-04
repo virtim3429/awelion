@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Keep Awelion's reusable brand sections in `src/components/awelion-home.tsx` and shared visual tokens in `src/styles.css` so future pages can reuse the home-page system.
